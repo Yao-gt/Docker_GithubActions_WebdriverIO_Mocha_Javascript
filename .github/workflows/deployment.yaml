@@ -1,0 +1,74 @@
+name: deployment
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+        - name: Checkout
+          uses: actions/checkout@v2
+
+        - uses: actions/setup-node@v1
+          with:
+            node-version: 16.13.1
+
+        - name: Build the docker-compose up
+          timeout-minutes: 2
+          run: docker-compose up -d
+
+        - name: Check running containers
+          run: docker ps
+
+        - name: Install
+          run: npm install
+
+        - name: Test
+          run: npm run wdio
+
+        - uses: actions/upload-artifact@v1
+          if: failure()
+          with:
+            name: logs
+            path: logs
+
+        - name: Generate Allure results
+          run: |
+            npm install -g allure-commandline --save-dev
+            allure generate --clean
+
+        - name: Get Allure history
+          uses: actions/checkout@v2
+          if: always()
+          continue-on-error: true
+          with:
+            ref: gh-pages
+            path: gh-pages
+
+        - name: Allure Report action from marketplace
+          uses: simple-elf/allure-report-action@master
+          if: always()
+          id: allure-report
+          with:
+            allure_results: allure-results
+            gh_pages: gh-pages
+            allure_report: allure-report
+            allure_history: allure-history
+            keep_reports: 20
+
+        - name: Deploy report to Github Pages
+          if: always()
+          uses: peaceiris/actions-gh-pages@v2
+          env:
+            PERSONAL_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            PUBLISH_BRANCH: gh-pages
+            PUBLISH_DIR: allure-history  
+
+        - name: Build the docker compose down
+          timeout-minutes: 2
+          run: docker-compose down
+        
+        - name: Slack Notification
+          uses: rtCamp/action-slack-notify@v2
+          if: always()
+          env:
+            SLACK_MESSAGE: 'Allure Report: ${{ secrets.VAULT_ADDR }}'
+            SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}

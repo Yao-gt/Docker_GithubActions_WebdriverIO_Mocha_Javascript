@@ -1,0 +1,611 @@
+{
+  "uid" : "acb3362face6414",
+  "name" : "should signup with valid fields",
+  "fullName" : "Login Test Scenarios.should signup with valid fields",
+  "historyId" : "efeabc98fa869115118877658c44b916",
+  "time" : {
+    "start" : 1646925454583,
+    "stop" : 1646925472104,
+    "duration" : 17521
+  },
+  "description" : "",
+  "descriptionHtml" : "",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 4,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "POST /session/:sessionId/url",
+      "time" : {
+        "start" : 1646925454594,
+        "stop" : 1646925458809,
+        "duration" : 4215
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "bae9a35330413622",
+        "name" : "Request",
+        "source" : "bae9a35330413622.json",
+        "type" : "application/json",
+        "size" : 48
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925458811,
+        "stop" : 1646925459179,
+        "duration" : 368
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "fba7befc060435b7",
+        "name" : "Request",
+        "source" : "fba7befc060435b7.json",
+        "type" : "application/json",
+        "size" : 66
+      }, {
+        "uid" : "6b71eddf0e70c80c",
+        "name" : "Response",
+        "source" : "6b71eddf0e70c80c.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/f406357e-ac0e-44b9-9587-b258dafe9737/clear",
+      "time" : {
+        "start" : 1646925459190,
+        "stop" : 1646925459680,
+        "duration" : 490
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element/f406357e-ac0e-44b9-9587-b258dafe9737/value",
+      "time" : {
+        "start" : 1646925459688,
+        "stop" : 1646925463192,
+        "duration" : 3504
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "b2675961d17e3ea7",
+        "name" : "Request",
+        "source" : "b2675961d17e3ea7.json",
+        "type" : "application/json",
+        "size" : 20
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925463194,
+        "stop" : 1646925463334,
+        "duration" : 140
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "50a66dba5d670e2",
+        "name" : "Request",
+        "source" : "50a66dba5d670e2.json",
+        "type" : "application/json",
+        "size" : 65
+      }, {
+        "uid" : "65c11f9625fa968b",
+        "name" : "Response",
+        "source" : "65c11f9625fa968b.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/c0f29202-9733-4770-b21e-75771ce33de6/clear",
+      "time" : {
+        "start" : 1646925463347,
+        "stop" : 1646925463740,
+        "duration" : 393
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element/c0f29202-9733-4770-b21e-75771ce33de6/value",
+      "time" : {
+        "start" : 1646925463746,
+        "stop" : 1646925464320,
+        "duration" : 574
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "86ffd872ee4dc08b",
+        "name" : "Request",
+        "source" : "86ffd872ee4dc08b.json",
+        "type" : "application/json",
+        "size" : 20
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925464321,
+        "stop" : 1646925464539,
+        "duration" : 218
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "acc4c76d989dd95d",
+        "name" : "Request",
+        "source" : "acc4c76d989dd95d.json",
+        "type" : "application/json",
+        "size" : 61
+      }, {
+        "uid" : "ea0ab5bf4739752a",
+        "name" : "Response",
+        "source" : "ea0ab5bf4739752a.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/9dee7e9d-8654-4bd4-bc53-a876f55a0402/clear",
+      "time" : {
+        "start" : 1646925464543,
+        "stop" : 1646925464787,
+        "duration" : 244
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element/9dee7e9d-8654-4bd4-bc53-a876f55a0402/value",
+      "time" : {
+        "start" : 1646925464789,
+        "stop" : 1646925465316,
+        "duration" : 527
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "1659e89e90065be6",
+        "name" : "Request",
+        "source" : "1659e89e90065be6.json",
+        "type" : "application/json",
+        "size" : 25
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925465317,
+        "stop" : 1646925465549,
+        "duration" : 232
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "22caf5195c15cb5e",
+        "name" : "Request",
+        "source" : "22caf5195c15cb5e.json",
+        "type" : "application/json",
+        "size" : 61
+      }, {
+        "uid" : "9ec7877eb92da016",
+        "name" : "Response",
+        "source" : "9ec7877eb92da016.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/59ff2572-9b79-45aa-98c3-183b813a438b/clear",
+      "time" : {
+        "start" : 1646925465555,
+        "stop" : 1646925466035,
+        "duration" : 480
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element/59ff2572-9b79-45aa-98c3-183b813a438b/value",
+      "time" : {
+        "start" : 1646925466038,
+        "stop" : 1646925466708,
+        "duration" : 670
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "1ce9470ab04a1523",
+        "name" : "Request",
+        "source" : "1ce9470ab04a1523.json",
+        "type" : "application/json",
+        "size" : 53
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925466708,
+        "stop" : 1646925466770,
+        "duration" : 62
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "4d9d950a6d668470",
+        "name" : "Request",
+        "source" : "4d9d950a6d668470.json",
+        "type" : "application/json",
+        "size" : 64
+      }, {
+        "uid" : "d7dbf9f4a263c7c",
+        "name" : "Response",
+        "source" : "d7dbf9f4a263c7c.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/aed33d8e-982e-47a5-9ec9-9f7547ce48d1/clear",
+      "time" : {
+        "start" : 1646925466774,
+        "stop" : 1646925466919,
+        "duration" : 145
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element/aed33d8e-982e-47a5-9ec9-9f7547ce48d1/value",
+      "time" : {
+        "start" : 1646925466920,
+        "stop" : 1646925467166,
+        "duration" : 246
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "9a203bbdb043ba5c",
+        "name" : "Request",
+        "source" : "9a203bbdb043ba5c.json",
+        "type" : "application/json",
+        "size" : 24
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925467166,
+        "stop" : 1646925467227,
+        "duration" : 61
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "d54ecaa1848a91c3",
+        "name" : "Request",
+        "source" : "d54ecaa1848a91c3.json",
+        "type" : "application/json",
+        "size" : 99
+      }, {
+        "uid" : "b09b5dc526096c9",
+        "name" : "Response",
+        "source" : "b09b5dc526096c9.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/dabeeb7f-a5c4-4859-8cc8-bbd36f7c845c/click",
+      "time" : {
+        "start" : 1646925467232,
+        "stop" : 1646925467726,
+        "duration" : 494
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925467726,
+        "stop" : 1646925467949,
+        "duration" : 223
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "fd1e4a9e23416451",
+        "name" : "Request",
+        "source" : "fd1e4a9e23416451.json",
+        "type" : "application/json",
+        "size" : 107
+      }, {
+        "uid" : "8def4955761df28f",
+        "name" : "Response",
+        "source" : "8def4955761df28f.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/e5361f5a-af29-499c-ac21-46eabb289a96/click",
+      "time" : {
+        "start" : 1646925467954,
+        "stop" : 1646925468230,
+        "duration" : 276
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925468230,
+        "stop" : 1646925468287,
+        "duration" : 57
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "bb62bbd51257dddd",
+        "name" : "Request",
+        "source" : "bb62bbd51257dddd.json",
+        "type" : "application/json",
+        "size" : 66
+      }, {
+        "uid" : "a22909c1a0a91fc5",
+        "name" : "Response",
+        "source" : "a22909c1a0a91fc5.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/667dddde-5e07-4667-bca5-d492b80305b4/click",
+      "time" : {
+        "start" : 1646925468290,
+        "stop" : 1646925468542,
+        "duration" : 252
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "POST /session/:sessionId/element",
+      "time" : {
+        "start" : 1646925468542,
+        "stop" : 1646925468674,
+        "duration" : 132
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "11ea5cb0c549ac55",
+        "name" : "Request",
+        "source" : "11ea5cb0c549ac55.json",
+        "type" : "application/json",
+        "size" : 123
+      }, {
+        "uid" : "aa3c4bd18b7a1ee8",
+        "name" : "Response",
+        "source" : "aa3c4bd18b7a1ee8.json",
+        "type" : "application/json",
+        "size" : 83
+      } ],
+      "parameters" : [ ],
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "POST /session/:sessionId/element/fc3d399f-7f4b-44f6-ab27-cd6b56f0bf50/click",
+      "time" : {
+        "start" : 1646925468677,
+        "stop" : 1646925472101,
+        "duration" : 3424
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0,
+      "hasContent" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 24,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 24,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Sign up"
+  }, {
+    "name" : "framework",
+    "value" : "wdio"
+  }, {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "thread",
+    "value" : "2-0"
+  }, {
+    "name" : "suite",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testClass",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testMethod",
+    "value" : "should signup with valid fields"
+  }, {
+    "name" : "package",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure1"
+  } ],
+  "parameters" : [ {
+    "name" : "browser",
+    "value" : "msedge-97.0.1072.69"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "b3315dd381594106",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925219007,
+        "stop" : 1646925233327,
+        "duration" : 14320
+      }
+    }, {
+      "uid" : "c479d68b3241e946",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925029570,
+        "stop" : 1646925046256,
+        "duration" : 16686
+      }
+    }, {
+      "uid" : "7b52a592157cc7aa",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646924704466,
+        "stop" : 1646924718151,
+        "duration" : 13685
+      }
+    }, {
+      "uid" : "f4dab6a0c42022c0",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646924404283,
+        "stop" : 1646924420643,
+        "duration" : 16360
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "acb3362face6414.json",
+  "parameterValues" : [ "msedge-97.0.1072.69" ]
+}

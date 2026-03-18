@@ -1,0 +1,179 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "Login Test Scenarios",
+    "children" : [ {
+      "name" : "should signup with valid fields",
+      "uid" : "a8c375333a95c711",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925454298,
+        "stop" : 1646925469827,
+        "duration" : 15529
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "chrome-97.0.4692.99" ]
+    }, {
+      "name" : "should signup with valid fields",
+      "uid" : "acb3362face6414",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925454583,
+        "stop" : 1646925472104,
+        "duration" : 17521
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "msedge-97.0.1072.69" ]
+    }, {
+      "name" : "should signup with valid fields",
+      "uid" : "81dba97b15482728",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925460650,
+        "stop" : 1646925474178,
+        "duration" : 13528
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "firefox-96.0.3" ]
+    }, {
+      "name" : "should deny access with wrong credentials",
+      "uid" : "d2da1df448f286d5",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925469828,
+        "stop" : 1646925473378,
+        "duration" : 3550
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "chrome-97.0.4692.99" ]
+    }, {
+      "name" : "should deny access with wrong credentials",
+      "uid" : "842504afefd7c5b1",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925472105,
+        "stop" : 1646925476057,
+        "duration" : 3952
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "msedge-97.0.1072.69" ]
+    }, {
+      "name" : "should login with valid credentials",
+      "uid" : "6c17394c7311f320",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "skipped",
+      "time" : {
+        "start" : 1646925473379,
+        "stop" : 1646925473380,
+        "duration" : 1
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "chrome-97.0.4692.99" ]
+    }, {
+      "name" : "should deny access with wrong credentials",
+      "uid" : "9e74df549e8016c1",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925474178,
+        "stop" : 1646925476968,
+        "duration" : 2790
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "firefox-96.0.3" ]
+    }, {
+      "name" : "should login with valid credentials",
+      "uid" : "1cd030352b7ba624",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "skipped",
+      "time" : {
+        "start" : 1646925476058,
+        "stop" : 1646925476059,
+        "duration" : 1
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "msedge-97.0.1072.69" ]
+    }, {
+      "name" : "should login with valid credentials",
+      "uid" : "ace91b2e1c34b26b",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "skipped",
+      "time" : {
+        "start" : 1646925476969,
+        "stop" : 1646925476971,
+        "duration" : 2
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 4,
+      "retriesStatusChange" : false,
+      "parameters" : [ "firefox-96.0.3" ]
+    }, {
+      "name" : "should login with valid credentials and logout",
+      "uid" : "66fd87014e0c208",
+      "parentUid" : "dfa67ec07da0e40b37f9340726fa9c18",
+      "status" : "skipped",
+      "time" : {
+        "start" : 1646925476969,
+        "stop" : 1646925476969,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 14,
+      "retriesStatusChange" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "dfa67ec07da0e40b37f9340726fa9c18"
+  } ]
+}

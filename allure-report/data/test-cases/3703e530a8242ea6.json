@@ -1,0 +1,62 @@
+{
+  "uid" : "3703e530a8242ea6",
+  "name" : "should login with valid credentials",
+  "fullName" : "Login Test Scenarios.should login with valid credentials",
+  "historyId" : "1569ee80fb15641780c90884aae7d408",
+  "time" : {
+    "start" : 1646924426759,
+    "stop" : 1646924426761,
+    "duration" : 2
+  },
+  "description" : "",
+  "descriptionHtml" : "",
+  "status" : "skipped",
+  "statusMessage" : "Test ignored",
+  "statusTrace" : "undefined",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "framework",
+    "value" : "wdio"
+  }, {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "thread",
+    "value" : "1-0"
+  }, {
+    "name" : "suite",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testClass",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testMethod",
+    "value" : "should login with valid credentials"
+  }, {
+    "name" : "package",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure1"
+  } ],
+  "parameters" : [ {
+    "name" : "browser",
+    "value" : "firefox-96.0.3"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "3703e530a8242ea6.json",
+  "parameterValues" : [ "firefox-96.0.3" ]
+}

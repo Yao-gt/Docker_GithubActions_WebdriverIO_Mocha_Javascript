@@ -1,0 +1,100 @@
+{
+  "uid" : "1cd030352b7ba624",
+  "name" : "should login with valid credentials",
+  "fullName" : "Login Test Scenarios.should login with valid credentials",
+  "historyId" : "9b6b87558c1fcd5864ca0ceac8a58b8c",
+  "time" : {
+    "start" : 1646925476058,
+    "stop" : 1646925476059,
+    "duration" : 1
+  },
+  "description" : "",
+  "descriptionHtml" : "",
+  "status" : "skipped",
+  "statusMessage" : "Test ignored",
+  "statusTrace" : "undefined",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 4,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "framework",
+    "value" : "wdio"
+  }, {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "thread",
+    "value" : "2-0"
+  }, {
+    "name" : "suite",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testClass",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testMethod",
+    "value" : "should login with valid credentials"
+  }, {
+    "name" : "package",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure1"
+  } ],
+  "parameters" : [ {
+    "name" : "browser",
+    "value" : "msedge-97.0.1072.69"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "ca5a7357de7eaa34",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925240343,
+        "stop" : 1646925240344,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "6ea6fc15d8a90af6",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925050787,
+        "stop" : 1646925050788,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "d3385e92a6931863",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646924723459,
+        "stop" : 1646924723460,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "3377aa5385196980",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646924424954,
+        "stop" : 1646924424964,
+        "duration" : 10
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "1cd030352b7ba624.json",
+  "parameterValues" : [ "msedge-97.0.1072.69" ]
+}

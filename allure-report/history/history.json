@@ -1,0 +1,196 @@
+{
+  "604fb334c3f6ad6fbed085611c832eb6" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "9e74df549e8016c1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925474178,
+        "stop" : 1646925476968,
+        "duration" : 2790
+      }
+    } ]
+  },
+  "d467a93821f7e18468de608cdc2bd36a" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "6c17394c7311f320",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925473379,
+        "stop" : 1646925473380,
+        "duration" : 1
+      }
+    } ]
+  },
+  "efeabc98fa869115118877658c44b916" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "acb3362face6414",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925454583,
+        "stop" : 1646925472104,
+        "duration" : 17521
+      }
+    } ]
+  },
+  "9b6b87558c1fcd5864ca0ceac8a58b8c" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "1cd030352b7ba624",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925476058,
+        "stop" : 1646925476059,
+        "duration" : 1
+      }
+    } ]
+  },
+  "c1f5e96efe3fbdf8b6cba83a1f19e2e4" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "a8c375333a95c711",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925454298,
+        "stop" : 1646925469827,
+        "duration" : 15529
+      }
+    } ]
+  },
+  "5732bb2835ae1ea251597521c81dc36d" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "81dba97b15482728",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925460650,
+        "stop" : 1646925474178,
+        "duration" : 13528
+      }
+    } ]
+  },
+  "316224d5e39243369e34bf43070526ba" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "842504afefd7c5b1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925472105,
+        "stop" : 1646925476057,
+        "duration" : 3952
+      }
+    } ]
+  },
+  "f5ff013462ffd04dd3e59236c7ab06d5" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "d2da1df448f286d5",
+      "status" : "passed",
+      "time" : {
+        "start" : 1646925469828,
+        "stop" : 1646925473378,
+        "duration" : 3550
+      }
+    } ]
+  },
+  "94941ba3db9d4bbb584fd856f7f57754" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "66fd87014e0c208",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925476969,
+        "stop" : 1646925476969,
+        "duration" : 0
+      }
+    } ]
+  },
+  "1569ee80fb15641780c90884aae7d408" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 1,
+      "passed" : 0,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "ace91b2e1c34b26b",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925476969,
+        "stop" : 1646925476971,
+        "duration" : 2
+      }
+    } ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "uid" : "efb3f9c0a67868bd",
+  "name" : "should login with valid credentials and logout",
+  "fullName" : "Login Test Scenarios.should login with valid credentials and logout",
+  "historyId" : "94941ba3db9d4bbb584fd856f7f57754",
+  "time" : {
+    "start" : 1646924725948,
+    "stop" : 1646924725948,
+    "duration" : 0
+  },
+  "description" : "",
+  "descriptionHtml" : "",
+  "status" : "skipped",
+  "statusMessage" : "Test ignored",
+  "statusTrace" : "undefined",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testClass",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testMethod",
+    "value" : "should login with valid credentials and logout"
+  }, {
+    "name" : "package",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure1"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "efb3f9c0a67868bd.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,101 @@
+[ {
+  "uid" : "842504afefd7c5b1",
+  "name" : "should deny access with wrong credentials",
+  "time" : {
+    "start" : 1646925472105,
+    "stop" : 1646925476057,
+    "duration" : 3952
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "66fd87014e0c208",
+  "name" : "should login with valid credentials and logout",
+  "time" : {
+    "start" : 1646925476969,
+    "stop" : 1646925476969,
+    "duration" : 0
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "6c17394c7311f320",
+  "name" : "should login with valid credentials",
+  "time" : {
+    "start" : 1646925473379,
+    "stop" : 1646925473380,
+    "duration" : 1
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "9e74df549e8016c1",
+  "name" : "should deny access with wrong credentials",
+  "time" : {
+    "start" : 1646925474178,
+    "stop" : 1646925476968,
+    "duration" : 2790
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ace91b2e1c34b26b",
+  "name" : "should login with valid credentials",
+  "time" : {
+    "start" : 1646925476969,
+    "stop" : 1646925476971,
+    "duration" : 2
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "d2da1df448f286d5",
+  "name" : "should deny access with wrong credentials",
+  "time" : {
+    "start" : 1646925469828,
+    "stop" : 1646925473378,
+    "duration" : 3550
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "81dba97b15482728",
+  "name" : "should signup with valid fields",
+  "time" : {
+    "start" : 1646925460650,
+    "stop" : 1646925474178,
+    "duration" : 13528
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "a8c375333a95c711",
+  "name" : "should signup with valid fields",
+  "time" : {
+    "start" : 1646925454298,
+    "stop" : 1646925469827,
+    "duration" : 15529
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "acb3362face6414",
+  "name" : "should signup with valid fields",
+  "time" : {
+    "start" : 1646925454583,
+    "stop" : 1646925472104,
+    "duration" : 17521
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "1cd030352b7ba624",
+  "name" : "should login with valid credentials",
+  "time" : {
+    "start" : 1646925476058,
+    "stop" : 1646925476059,
+    "duration" : 1
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+} ]

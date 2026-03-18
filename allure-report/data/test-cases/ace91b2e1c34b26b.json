@@ -1,0 +1,100 @@
+{
+  "uid" : "ace91b2e1c34b26b",
+  "name" : "should login with valid credentials",
+  "fullName" : "Login Test Scenarios.should login with valid credentials",
+  "historyId" : "1569ee80fb15641780c90884aae7d408",
+  "time" : {
+    "start" : 1646925476969,
+    "stop" : 1646925476971,
+    "duration" : 2
+  },
+  "description" : "",
+  "descriptionHtml" : "",
+  "status" : "skipped",
+  "statusMessage" : "Test ignored",
+  "statusTrace" : "undefined",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 4,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "framework",
+    "value" : "wdio"
+  }, {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "thread",
+    "value" : "1-0"
+  }, {
+    "name" : "suite",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testClass",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "testMethod",
+    "value" : "should login with valid credentials"
+  }, {
+    "name" : "package",
+    "value" : "Login Test Scenarios"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure1"
+  } ],
+  "parameters" : [ {
+    "name" : "browser",
+    "value" : "firefox-96.0.3"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "acf09fe2b9c1aef3",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925240222,
+        "stop" : 1646925240224,
+        "duration" : 2
+      }
+    }, {
+      "uid" : "f46f19d9fe16140a",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646925051708,
+        "stop" : 1646925051709,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "23ef264643aa9cbe",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646924725948,
+        "stop" : 1646924725949,
+        "duration" : 1
+      }
+    }, {
+      "uid" : "3703e530a8242ea6",
+      "status" : "skipped",
+      "statusDetails" : "Test ignored",
+      "time" : {
+        "start" : 1646924426759,
+        "stop" : 1646924426761,
+        "duration" : 2
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "ace91b2e1c34b26b.json",
+  "parameterValues" : [ "firefox-96.0.3" ]
+}
